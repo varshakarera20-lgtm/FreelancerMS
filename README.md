@@ -108,3 +108,10 @@ Login Credentials
 | admin | username | — |
 | freelancers | id (AUTO_INCREMENT) | — |
 | projects | id (AUTO_INCREMENT) | freelancer_id → freelancers(id) |
+
+
+github readme file link
+|repo:varshakarera20-lgtm/FreelancerMS |
+
+youtube video link
+|https://youtu.be/APT2sJTb8Hg|
